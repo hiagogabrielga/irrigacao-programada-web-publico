@@ -1,0 +1,87 @@
+/* Em vez de :root, defina as CSS vars no escopo local do componente */
+.wrapper {
+  --slider-fill: #1bb83d;   /* verde preenchido */
+  --slider-bg: #d6e7f0;     /* trilha "vazia" */
+  --slider-thumb: #ffffff;  /* bolinha */
+  --slider-thumb-border: #0ea34a;
+  --text-muted: #697780;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label {
+  font-size: 14px;
+  color: #1d2b34;
+}
+
+.help {
+  margin: 4px 0 0 0;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+/* ===== Range base ===== */
+.slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--slider-bg);
+  outline: none;
+  transition: filter 0.2s ease;
+}
+
+/* hover/focus */
+.slider:hover { filter: brightness(0.98); }
+.slider:focus-visible { outline: 2px solid #8ee1a7; outline-offset: 3px; }
+
+/* ===== WebKit (Chrome, Edge, Safari) ===== */
+.slider::-webkit-slider-runnable-track {
+  height: 6px;
+  background: transparent; /* usamos o inline style no input */
+  border-radius: 999px;
+}
+
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--slider-thumb);
+  border: 2px solid var(--slider-thumb-border);
+  margin-top: -6px; /* centraliza na trilha */
+  box-shadow: 0 1px 2px rgba(0,0,0,.15);
+  cursor: pointer;
+}
+
+/* ===== Firefox ===== */
+.slider::-moz-range-track {
+  height: 6px;
+  background: transparent;
+  border-radius: 999px;
+}
+
+.slider::-moz-range-progress {
+  height: 6px;
+  background: var(--slider-fill);
+  border-radius: 999px 0 0 999px;
+}
+
+.slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--slider-thumb);
+  border: 2px solid var(--slider-thumb-border);
+  box-shadow: 0 1px 2px rgba(0,0,0,.15);
+  cursor: pointer;
+}
+
+/* disabled */
+.slider:disabled { opacity: .6; cursor: not-allowed; }

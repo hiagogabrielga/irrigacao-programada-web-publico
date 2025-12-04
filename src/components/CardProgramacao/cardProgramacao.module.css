@@ -1,0 +1,123 @@
+.switch {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  width: 60px;
+  height: 35px;
+  border-radius: 10px;
+  box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px,
+    rgba(60, 64, 67, 0.15) 0px 1px 3px 1px;
+}
+
+/* Hide the default checkbox */
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* The slider */
+.slider {
+  position: absolute;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.4s;
+  border-radius: 25px;
+  width: 60px;
+  height: 35px;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+.CardProgramacao {
+  width: 95%;
+  margin: 10px auto;
+  border-radius: 15px;
+  box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px,
+    rgba(60, 64, 67, 0.15) 0px 1px 3px 1px;
+  background-color: black;
+}
+
+.ContainerProgramacao {
+  width: 99%;
+  background-color: rgb(228, 228, 228);
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.semana {
+  display: flex;
+  flex-direction: column;
+}
+
+.dias {
+  display: flex;
+  gap: 5px;
+}
+
+.nome {
+  font-weight: bold;
+}
+
+.ativo {
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+.trash {
+  position: relative;
+  right: 0;
+  top: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px,
+    rgba(60, 64, 67, 0.15) 0px 1px 3px 1px;
+}
+
+.trash:hover {
+  background-color: red;
+  color: white;
+}
+
+.cabecalho {
+  display: flex;
+  justify-content: space-between;
+}
+
+.horaAtivacao {
+  display: flex;
+  flex-direction: column;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+.horaAtivacao > input {
+  max-width: 300px;
+  width: 100%;
+  height: 30px;
+  padding: 5px;
+  margin-top: 10px;
+  border-radius: 10px;
+  border: none;
+  box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px,
+    rgba(60, 64, 67, 0.15) 0px 1px 3px 1px;
+}
+
+.horaAtivacao > input:focus{
+    outline: #1bb83d86 3px solid;
+}
+
+.componetsCabecalho {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}

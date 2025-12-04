@@ -1,0 +1,176 @@
+.modal {
+  width: 100vw;
+  height: 100vh;
+  z-index: 1999;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+.containerControleManual {
+  display: flex;
+  justify-content: space-between;
+
+}
+
+.controleManual{
+  width: 340px;
+}
+
+.controladorStatus{
+  right: 20px;
+  top: 10px;
+  position: absolute;
+}
+
+.btnAtivar {
+  border: none;
+  margin-top: 5px;
+  padding: 4px;
+  border-radius: 5px;
+    width: 70px;
+  height: 40px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-size: 16px;
+  font-weight: bold;
+  margin-left: 10px;
+}
+.containerInputButton{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+.btnAtivar:hover {
+  color: white;
+  background-color: #1bb83d;
+}
+
+.btnDesligar {
+  border-radius: 5px;
+  border: none;
+  margin-top: 5px;
+  padding: 4px;
+  width: 70px;
+  height: 40px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-size: 16px;
+  font-weight: bold;
+  margin-left: 10px;
+}
+
+.btnDesligar:hover {
+  color: white;
+  background-color: red;
+}
+
+.subInput {
+  max-width: 260px;
+  width: 100%;
+  height: 40px;
+  border-radius: 10px;
+  border: 1px solid black;
+  padding: 10px;
+  margin-top: 5px;
+}
+
+.formulario {
+  background-color: #afafaf;
+  position: relative;
+  width: 60vw;
+  height: 90%;
+  margin: 30px auto;
+  overflow-y: auto;
+  padding: 15px;
+  border-radius: 15px;
+  z-index: 2000;
+}
+
+.containerCard {
+  background-color: white;
+  padding: 10px;
+  border-radius: 15px;
+  margin-top: 15px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: bolder;
+  margin-bottom: 15px;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  backdrop-filter: saturate(120%) blur(2px);
+  z-index: var(--z-overlay);
+}
+
+.tituloModal {
+  font-size: 20px;
+  text-align: center;
+  font-weight: bolder;
+  background-color: white;
+  width: 60%;
+  margin: auto;
+  height: 40px;
+  border-radius: 15px;
+  align-items: center;
+  justify-content: center;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  display: flex;
+}
+
+.nomeControlador {
+  flex-direction: column;
+  display: flex;
+}
+
+.spanInput {
+  font-weight: bolder;
+}
+
+.input {
+  max-width: 340px;
+  width: 100%;
+  height: 40px;
+  border-radius: 10px;
+  border: 1px solid black;
+  padding: 10px;
+  margin-top: 15px;
+}
+
+.input:focus {
+  outline: #1bb83d86 3px solid;
+}
+
+.closeModal {
+  background-color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  transition: all 0.2s;
+  cursor: pointer;
+  position: absolute;
+}
+
+.closeModal:hover {
+  background-color: red;
+  color: white;
+}
+
+@media screen and (max-width: 683px) {
+  .formulario {
+    width: 90vw;
+  }
+}

@@ -1,0 +1,319 @@
+.card {
+  box-sizing: border-box;
+  min-width: 370px;
+  height: 235px;
+  max-width: 400px;
+  border-radius: 17px;
+  margin: 5px;
+  box-shadow: var(--shadow-1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  background: #fff;
+}
+
+/* mantém proporção opcionalmente (comente se não quiser): */
+/* .card { aspect-ratio: 16 / 9; } */
+
+/* container da card (cobre typo "continerCard") */
+.containerCard,
+.continerCard {
+  width: 98%;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: white;
+  padding: var(--pad);
+  border-radius: var(--radius-card);
+}
+
+/* cabeçalho que quebra e espaça bem no mobile */
+.cabecalho {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  justify-content: space-between;
+}
+
+/* botão lixeira */
+.menu {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s, transform 0.1s;
+  box-shadow: var(--shadow-2);
+  flex: 0 0 auto;
+}
+
+.menu:active {
+  transform: scale(0.98);
+}
+
+/* bloco ícone + nome + status (cobre typo "componetsCabecalho") */
+.iconNomeAndAtivo {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 10px;
+  flex: 1 1 220px; /* em vez de width fixa */
+  min-width: 0; /* permite encolher */
+}
+.componetsCabecalho {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* ícone */
+.containerIcon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  padding: 10px;
+  border-radius: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: var(--shadow-2);
+  flex: 0 0 auto;
+}
+.containerIcon:hover {
+  transform: translateY(-2px);
+}
+
+.continerNomeAndAtivo {
+  margin-left: 6px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  min-width: 0;
+}
+
+.title {
+  font-weight: 700;
+  font-size: clamp(14px, 2.8vw, 16px);
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ativo {
+  opacity: 0.7;
+}
+
+/* botão config ocupa a largura no mobile */
+.butonConfig {
+  width: 100%;
+  min-height: 40px;
+  margin: 8px 0 0;
+  border: 1.5px solid currentColor;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s, transform 0.1s;
+  font-weight: 800;
+  font-size: clamp(14px, 3.5vw, 16px);
+  padding: 8px 10px;
+}
+.butonConfigAtivo:hover {
+  color: white;
+  background-color: var(--green);
+}
+
+.butonConfigNAtivo:hover {
+  color: white;
+  background-color: red;
+}
+
+.butonConfigNConec:hover {
+  background-color: #ccc;
+}
+
+.butonConfig:active {
+  transform: scale(0.99);
+}
+
+.iconConfig {
+  margin-right: 8px;
+}
+
+/* lista: altura flexível com rolagem se exceder */
+.lista {
+  font-size: clamp(13px, 2.8vw, 15px);
+  margin-top: 10px;
+  margin-bottom: 12px;
+  max-height: 30vh; /* adapta à altura da viewport */
+  overflow: auto;
+  flex: 1; /* rolagem quando precisar */
+  padding-right: 4px; /* espaço pro scrollbar */
+}
+
+.itemLista {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.textItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  flex-wrap: wrap;
+}
+
+/* estado desabilitado */
+.desabilitado {
+  pointer-events: none;
+  opacity: 0.6;
+}
+
+
+.menuModal{
+  display: flex;
+  flex-direction: column;
+  background-color: #e2e2e2;
+  position: absolute;
+  margin-top: 162px;
+  width: 292px;
+  right: 20px;
+  padding: 10px;
+  border-radius: 10px;
+  z-index: 100;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+.containerControleManual {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+}
+
+
+.controladorStatus{
+  right: 20px;
+  top: 10px;
+  position: absolute;
+}
+
+.btnAtivar {
+  border: none;
+  margin-top: 5px;
+  padding: 4px;
+  border-radius: 5px;
+  width: 70px;
+  margin-left: 5px;
+  height: 40px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-size: 16px;
+  font-weight: bold;
+}
+.containerInputButton{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+}
+
+.btnAtivar:hover {
+  color: white;
+  background-color: #1bb83d;
+}
+
+.btnDesligar {
+  border-radius: 5px;
+  border: none;
+  margin-top: 5px;
+  padding: 4px;
+  width: 70px;
+  height: 40px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-size: 16px;
+  font-weight: bold;
+  margin-left: 10px;
+}
+
+.btnDesligar:hover {
+  color: white;
+  background-color: red;
+}
+
+.subInput {
+  max-width: 200px;
+  width: 100%;
+  height: 40px;
+  border-radius: 10px;
+  border: 1px solid black;
+  padding: 10px;
+  margin-top: 5px;
+}
+
+/* ====== BREAKPOINTS ====== */
+
+/* até 480px: compacta um pouco */
+@media (max-width: 480px) {
+  .card {
+    margin: 6px auto;
+  }
+  .containerCard,
+  .continerCard {
+    padding: 12px;
+  }
+  .containerIcon {
+    width: 40px;
+    height: 40px;
+  }
+  .menu {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+/* 481–767px: duas colunas se você usar um grid externo */
+@media (min-width: 481px) and (max-width: 767px) {
+  .card {
+    max-width: 360px;
+  }
+}
+
+/* 768px+: mais respiro e botão de config deixa de ser 100% se usado ao lado de outros */
+@media (min-width: 768px) {
+  .card {
+    max-width: 420px;
+  }
+  .butonConfig {
+    width: auto;
+    min-width: 180px;
+    align-self: flex-start;
+  }
+  .cabecalho {
+    flex-wrap: nowrap;
+  }
+}
+
+/* 1024px+: cards podem crescer um pouco mais */
+@media (min-width: 1024px) {
+  .card {
+    max-width: 480px;
+  }
+}
+
+/* reduz movimento se usuário preferir */
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .containerIcon,
+  .menu,
+  .butonConfig {
+    transition: none;
+  }
+}

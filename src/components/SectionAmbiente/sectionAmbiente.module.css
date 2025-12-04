@@ -1,0 +1,49 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(370px, 1fr));
+  justify-content: center; /* 👈 centraliza colunas */
+  gap: 12px;
+  width: 100%;
+  overflow-y: auto;
+}
+
+.ambienteTitle {
+  font-size: 20px;
+  font-weight: bolder;
+  margin-bottom: 20px;
+}
+
+.ambienteSection {
+  width: 100%;
+  background-color: rgb(245, 245, 245);
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.tituloToggle {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+}
+
+@media (max-width: 964px) {
+  .grid {
+    flex-direction: column;
+    align-items: center;
+    display: flex;
+    left: 30%;
+    width: 70%;
+  }
+
+  .ambienteSection {
+    padding: 5px;
+  }
+}
+
+@media (max-width: 767px) {
+  .grid {
+    width: 100%;
+    left: 0;
+  }
+}
